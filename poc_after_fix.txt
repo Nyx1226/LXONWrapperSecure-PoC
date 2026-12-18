@@ -1,0 +1,11 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/PoC_WrapperAdminBypass_Fixed.t.sol:PoC_WrapperAdminBypass_Fixed
+[PASS] test_PoC_adminCannotBypassEscrowTimelock() (gas: 3574916)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 10.45ms (8.98ms CPU time)
+
+Ran 1 test suite in 50.12ms (10.45ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)
+98fb1b1eca238e7c4c01cb1875f4a9bdd1ca43e5d93b5e82c18745680a421243  src/LXONWrapperSecure.sol
+0ac04011527c04fc7ea210e67376da8f908bef0bd4eb63d97a967d1a51279322  src/LXONWrapperSecureFixed.sol
+9e1aca443a618382c11637c582469f5fc101b9e2bf0f8b018c388ca50d34a137  test/PoC_WrapperAdminBypass.t.sol
+71c1201abab427c2880bc2b8a467e72fb30222eec22bd901c42553f21e261b88  test/PoC_WrapperAdminBypass_Fixed.t.sol

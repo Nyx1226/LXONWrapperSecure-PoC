@@ -1,0 +1,20 @@
+--- src/LXONWrapperSecure.sol	2026-12-18 10:39:36.687169800 +0530
++++ src/LXONWrapperSecureFixed.sol	2026-12-18 22:15:16.830188300 +0530
+@@ -56,7 +56,7 @@
+  * made. Until then `mint()`/`burnFrom()` on the deployed address remain open, which is why the liquidity
+  * automation in LXONWrapAndProvide.sol is not deployed either.
+  */
+-contract LXONWrapperSecure is ERC20, AccessControl {
++contract LXONWrapperSecureFixed is ERC20, AccessControl {
+     using SafeERC20 for IERC20;
+ 
+     string public constant NAME = "LXON Wrapped";
+@@ -93,6 +93,8 @@
+         mintCeiling = _mintCeiling;
+         _grantRole(DEFAULT_ADMIN_ROLE, msg.sender);
+         _grantRole(ESCROW_ROLE, _escrowTimelock);
++	_setRoleAdmin(ESCROW_ROLE, ESCROW_ROLE);
++	_setRoleAdmin(MINTER_ROLE, ESCROW_ROLE);
+         // MINTER_ROLE is intentionally NOT granted here. Add it deliberately, after the ceiling is set.
+     }
+ 
